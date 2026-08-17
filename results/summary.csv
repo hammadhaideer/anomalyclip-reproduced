@@ -1,0 +1,5 @@
+dataset,protocol,source_checkpoint,pixel_auroc,pixel_aupro,image_auroc,image_ap,source_log
+mvtec,final-layer,VisA,91.1,81.4,91.6,96.4,results/raw/mvtec.log
+visa,final-layer,MVTec-AD,95.5,86.7,82.0,85.3,results/raw/visa.log
+mvtec,multi-layer diagnostic,VisA,88.2,80.5,91.6,96.4,results/diagnostic_raw/mvtec_multilayer.log
+visa,multi-layer diagnostic,MVTec-AD,93.9,83.6,82.0,85.3,results/diagnostic_raw/visa_multilayer.log
