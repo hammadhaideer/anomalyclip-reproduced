@@ -58,6 +58,12 @@ results/raw/
 results/diagnostic_raw/
 ```
 
+## Reproduction boundary
+
+This is an evidence archive and verification wrapper, rather than a standalone AnomalyCLIP training or inference implementation. My public contribution here is the organization of final-layer and diagnostic records, aggregate tables, provenance notes, and the repository verifier; the original method belongs to the cited authors.
+
+For a fresh inference run, obtain the upstream code, licensed data, and checkpoints separately. [SOURCE_PROVENANCE.md](SOURCE_PROVENANCE.md) records the backbone and evaluation settings, but does not pin an upstream commit or checkpoint digest. An exact source-and-weight reproduction cannot therefore be reconstructed from this archive alone. The lightweight `environment.yml` is for working with the archive, not the full upstream inference stack.
+
 ## Verification
 
 Run:
@@ -72,7 +78,7 @@ Expected output:
 Repository verification: PASSED
 ```
 
-The verifier checks that required logs exist, aggregate results are present, no checkpoint binaries are included, and no local machine/user paths are leaked.
+The verifier checks that required logs exist, aggregate results are present, no checkpoint binaries are included, and no local machine/user paths are leaked. It does not run the model or independently re-estimate the reported metrics from images.
 
 ## Repository layout
 
