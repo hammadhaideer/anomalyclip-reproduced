@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="286" viewBox="0 0 1200 286" role="img" aria-labelledby="title desc">
+<title id="title">AnomalyCLIP public evidence archive</title>
+<desc id="desc">The repository archives final-layer evaluation logs, separate multi-layer diagnostic logs, aggregate results, source provenance and a verifier. It is not a standalone inference implementation.</desc>
+<rect width="1200" height="286" rx="18" fill="#f7f9fc"/>
+<text x="34" y="42" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#55718b">PUBLIC EVIDENCE ARCHIVE</text>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+  <rect x="30" y="70" width="250" height="145" rx="13" fill="#fff" stroke="#d4e0ea"/>
+  <rect x="30" y="70" width="250" height="7" rx="3.5" fill="#426d91"/>
+  <text x="52" y="111" fill="#17344e" font-size="18" font-weight="700">External inputs</text>
+  <text x="52" y="140" fill="#61778b" font-size="14">Upstream code and weights</text>
+  <text x="52" y="162" fill="#61778b" font-size="14">Licensed benchmark datasets</text>
+  <text x="52" y="190" fill="#8a9baa" font-size="12">Obtained separately</text>
+  <path d="M286 142 H326" stroke="#7895ad" stroke-width="2.5"/><path d="M318 134 L326 142 L318 150" stroke="#7895ad" stroke-width="2.5" fill="none"/>
+  <rect x="334" y="70" width="250" height="145" rx="13" fill="#fff" stroke="#d4e0ea"/>
+  <rect x="334" y="70" width="250" height="7" rx="3.5" fill="#568b91"/>
+  <text x="356" y="111" fill="#17344e" font-size="18" font-weight="700">Archived evaluations</text>
+  <text x="356" y="140" fill="#61778b" font-size="14">Final-layer primary logs</text>
+  <text x="356" y="162" fill="#61778b" font-size="14">Multi-layer diagnostics</text>
+  <text x="356" y="190" fill="#8a9baa" font-size="12">Two evidence streams kept separate</text>
+  <path d="M590 142 H630" stroke="#7895ad" stroke-width="2.5"/><path d="M622 134 L630 142 L622 150" stroke="#7895ad" stroke-width="2.5" fill="none"/>
+  <rect x="638" y="70" width="250" height="145" rx="13" fill="#fff" stroke="#d4e0ea"/>
+  <rect x="638" y="70" width="250" height="7" rx="3.5" fill="#b17b51"/>
+  <text x="660" y="111" fill="#17344e" font-size="18" font-weight="700">Result records</text>
+  <text x="660" y="140" fill="#61778b" font-size="14">Aggregate summary.csv</text>
+  <text x="660" y="162" fill="#61778b" font-size="14">Source and protocol notes</text>
+  <text x="660" y="190" fill="#8a9baa" font-size="12">MVTec-AD · VisA</text>
+  <path d="M894 142 H934" stroke="#7895ad" stroke-width="2.5"/><path d="M926 134 L934 142 L926 150" stroke="#7895ad" stroke-width="2.5" fill="none"/>
+  <rect x="942" y="70" width="228" height="145" rx="13" fill="#fff" stroke="#d4e0ea"/>
+  <rect x="942" y="70" width="228" height="7" rx="3.5" fill="#568b91"/>
+  <text x="964" y="111" fill="#17344e" font-size="18" font-weight="700">Archive verifier</text>
+  <text x="964" y="140" fill="#61778b" font-size="14">Checks required files</text>
+  <text x="964" y="162" fill="#61778b" font-size="14">Checks paths and records</text>
+  <text x="964" y="190" fill="#8a9baa" font-size="12">Does not rerun model inference</text>
+</g>
+<text x="34" y="253" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" fill="#6a8094">This repository is an evidence archive and verification wrapper, not a standalone AnomalyCLIP training or inference implementation.</text>
+</svg>
