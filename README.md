@@ -1,6 +1,10 @@
 # AnomalyCLIP Reproduced
 
-Independent reproduction notes and verified result logs for **AnomalyCLIP: Object-agnostic Prompt Learning for Zero-shot Anomaly Detection**.
+<p align="center">
+  <img src="assets/evidence-archive.svg" alt="AnomalyCLIP public evidence archive" width="100%">
+</p>
+
+Independent reproduction archive for **AnomalyCLIP: Object-agnostic Prompt Learning for Zero-shot Anomaly Detection**.
 
 This repository focuses on the zero-shot industrial anomaly-detection evaluation used in our research workflow. It publishes cleaned result logs, aggregate summaries, source/checkpoint provenance notes, and a lightweight verification script.
 
@@ -84,6 +88,8 @@ The verifier checks that required logs exist, aggregate results are present, no 
 
 ```text
 .
+├── assets/
+│   └── evidence-archive.svg
 ├── results/
 │   ├── raw/                    final-layer logs
 │   ├── diagnostic_raw/          multi-layer diagnostic logs
