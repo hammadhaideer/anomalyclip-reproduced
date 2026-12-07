@@ -4,6 +4,8 @@
   <img src="assets/evidence-archive.svg" alt="AnomalyCLIP public evidence archive" width="100%">
 </p>
 
+[![Verify public archive](https://github.com/hammadhaideer/anomalyclip-reproduced/actions/workflows/verify.yml/badge.svg)](https://github.com/hammadhaideer/anomalyclip-reproduced/actions/workflows/verify.yml)
+
 Independent reproduction archive for **AnomalyCLIP: Object-agnostic Prompt Learning for Zero-shot Anomaly Detection**.
 
 This repository focuses on the zero-shot industrial anomaly-detection evaluation used in our research workflow. It publishes cleaned result logs, aggregate summaries, source/checkpoint provenance notes, and a lightweight verification script.
@@ -71,6 +73,8 @@ For a fresh inference run, obtain the upstream code, licensed data, and checkpoi
 ## Verification
 
 Run:
+
+GitHub Actions runs this archive verifier on pushes and pull requests. The check validates the published files and summary records; it does not rerun AnomalyCLIP inference.
 
 ```bash
 python scripts/verify_repository.py
